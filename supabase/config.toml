@@ -1,0 +1,4 @@
+# The api function checks who is asking by itself, because guests and new players have no account yet.
+[functions.api]
+verify_jwt = false
+entrypoint = "./functions/api/bundle.js"
